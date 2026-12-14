@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page Not Found | Cuevia</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#05061a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/theme.css">
+<style>
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;display:grid;place-items:center;padding:48px 24px;text-align:center}
+.nf{max-width:520px}
+.nf small{display:block;margin-bottom:14px;color:var(--l);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.nf h1{margin:0 0 16px;font-size:clamp(38px,5vw,56px)}
+.nf p{margin:0 auto 28px;color:#b2b3c2}
+html[data-theme="light"] .nf p{color:#4d5270}
+</style>
+</head>
+<body>
+<div class="vignette" aria-hidden="true"></div>
+<main>
+  <div class="nf">
+    <small>404 · Not found</small>
+    <h1>This page doesn’t exist.</h1>
+    <p>The link may be outdated or mistyped. Head back to Cuevia to explore behavioural intelligence.</p>
+    <a class="cta" href="/">Back to Cuevia</a>
+  </div>
+</main>
+<script>
+try{if(localStorage.getItem('cuevia-theme')==='light')document.documentElement.dataset.theme='light'}catch{}
+</script>
+</body>
+</html>
